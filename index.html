@@ -152,7 +152,13 @@
     grid-template-columns: repeat(3, 1fr);
     gap: clamp(16px, 1.4vw, 24px);
   }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+  .grid + .grid { margin-top: clamp(16px, 1.4vw, 24px); }
+  .grid.two .thumb { height: clamp(260px, 26vw, 440px); }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .grid.two { grid-template-columns: 1fr; }
+  }
   .card {
     background: var(--panel);
     border: 1px solid var(--line);
@@ -252,7 +258,7 @@
     </section>
 
     <div class="section-head">
-      <h2>设定图</h2>
+      <h2>贤者校服</h2>
       <span>Original Files</span>
     </div>
 
@@ -269,6 +275,69 @@
         </a>
       </div>
     </article>
+
+    <div class="grid two">
+      <article class="card">
+        <a class="thumb" href="images/abyss-chibi-2.jpg" target="_blank" rel="noopener">
+          <img src="images/abyss-chibi-2.jpg" alt="阿比斯 QQ人（贤者校服）：黑色猫耳、拿着书本与药瓶，脚边有黑猫" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>QQ人（贤者校服）1</h3>
+          <div class="spec"><span>1200 × 1200</span><span>172 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/abyss-chibi-2.jpg" download="阿比斯-QQ人（贤者校服）1.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="images/abyss-chibi-3.webp" target="_blank" rel="noopener">
+          <img src="images/abyss-chibi-3.webp" alt="阿比斯 QQ人（贤者校服）：白色贤者长袍与羽毛发饰" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>QQ人（贤者校服）2</h3>
+          <div class="spec"><span>1792 × 1808</span><span>228 KB</span><span>WEBP</span></div>
+          <a class="dl" href="images/abyss-chibi-3.webp" download="阿比斯-QQ人（贤者校服）2.webp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="images/abyss-sketch.jpg" target="_blank" rel="noopener">
+          <img src="images/abyss-sketch.jpg" alt="阿比斯 正比（贤者校服）：笔记本上的贤者校服半身手绘" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>正比（贤者校服）1</h3>
+          <div class="spec"><span>1200 × 1200</span><span>242 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/abyss-sketch.jpg" download="阿比斯-正比（贤者校服）1.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="images/abyss-ink.jpg" target="_blank" rel="noopener">
+          <img src="images/abyss-ink.jpg" alt="阿比斯 正比（贤者校服）黑白速写：墨线风格半身像，手指向前" loading="lazy">
+        </a>
+        <div class="meta">
+          <h3>正比（贤者校服）2</h3>
+          <div class="spec"><span>1200 × 1600</span><span>188 KB</span><span>JPG</span></div>
+          <a class="dl" href="images/abyss-ink.jpg" download="阿比斯-正比（贤者校服）2.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+            下载原图
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-head sep">
+      <h2>常服</h2>
+      <span>Casual</span>
+    </div>
 
     <div class="grid">
       <article class="card">
@@ -314,61 +383,21 @@
       </article>
     </div>
 
-    <div class="section-head sep">
-      <h2>QQ人</h2>
-      <span>Chibi</span>
-    </div>
-
-    <div class="grid">
+    <div class="grid two">
       <article class="card">
         <a class="thumb" href="images/abyss-chibi-1.jpg" target="_blank" rel="noopener">
-          <img src="images/abyss-chibi-1.jpg" alt="阿比斯 QQ人（常服）参考例图：黑色猫耳、花冠、绿色眼睛、白色马甲" loading="lazy">
+          <img src="images/abyss-chibi-1.jpg" alt="阿比斯 参考例图：QQ人（常服），黑色猫耳、花冠、绿色眼睛、白色马甲" loading="lazy">
         </a>
         <div class="meta">
-          <h3>QQ人（常服）参考例图</h3>
+          <h3>参考例图：QQ人（常服）</h3>
           <div class="spec"><span>628 × 628</span><span>31 KB</span><span>JPG</span></div>
-          <a class="dl" href="images/abyss-chibi-1.jpg" download="阿比斯-QQ人（常服）参考例图.jpg">
+          <a class="dl" href="images/abyss-chibi-1.jpg" download="阿比斯-参考例图-QQ人（常服）.jpg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
             下载原图
           </a>
         </div>
       </article>
 
-      <article class="card">
-        <a class="thumb" href="images/abyss-chibi-2.jpg" target="_blank" rel="noopener">
-          <img src="images/abyss-chibi-2.jpg" alt="阿比斯 QQ人（贤者校服）：黑色猫耳、拿着书本与药瓶，脚边有黑猫" loading="lazy">
-        </a>
-        <div class="meta">
-          <h3>QQ人（贤者校服）1</h3>
-          <div class="spec"><span>1200 × 1200</span><span>172 KB</span><span>JPG</span></div>
-          <a class="dl" href="images/abyss-chibi-2.jpg" download="阿比斯-QQ人（贤者校服）1.jpg">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-            下载原图
-          </a>
-        </div>
-      </article>
-
-      <article class="card">
-        <a class="thumb" href="images/abyss-chibi-3.webp" target="_blank" rel="noopener">
-          <img src="images/abyss-chibi-3.webp" alt="阿比斯 QQ人（贤者校服）：白色贤者长袍与羽毛发饰" loading="lazy">
-        </a>
-        <div class="meta">
-          <h3>QQ人（贤者校服）2</h3>
-          <div class="spec"><span>1792 × 1808</span><span>228 KB</span><span>WEBP</span></div>
-          <a class="dl" href="images/abyss-chibi-3.webp" download="阿比斯-QQ人（贤者校服）2.webp">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-            下载原图
-          </a>
-        </div>
-      </article>
-    </div>
-
-    <div class="section-head sep">
-      <h2>正比</h2>
-      <span>Illustration</span>
-    </div>
-
-    <div class="grid">
       <article class="card">
         <a class="thumb" href="images/abyss-illu.jpg" target="_blank" rel="noopener">
           <img src="images/abyss-illu.jpg" alt="阿比斯 正比（常服）：花冠角色吃玉子烧，身旁围着毛绒生物与泰迪熊" loading="lazy">
@@ -377,34 +406,6 @@
           <h3>正比（常服）</h3>
           <div class="spec"><span>1200 × 1200</span><span>162 KB</span><span>JPG</span></div>
           <a class="dl" href="images/abyss-illu.jpg" download="阿比斯-正比（常服）.jpg">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-            下载原图
-          </a>
-        </div>
-      </article>
-
-      <article class="card">
-        <a class="thumb" href="images/abyss-sketch.jpg" target="_blank" rel="noopener">
-          <img src="images/abyss-sketch.jpg" alt="阿比斯 正比（贤者校服）：笔记本上的贤者校服半身手绘" loading="lazy">
-        </a>
-        <div class="meta">
-          <h3>正比（贤者校服）1</h3>
-          <div class="spec"><span>1200 × 1200</span><span>242 KB</span><span>JPG</span></div>
-          <a class="dl" href="images/abyss-sketch.jpg" download="阿比斯-正比（贤者校服）1.jpg">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-            下载原图
-          </a>
-        </div>
-      </article>
-
-      <article class="card">
-        <a class="thumb" href="images/abyss-ink.jpg" target="_blank" rel="noopener">
-          <img src="images/abyss-ink.jpg" alt="阿比斯 正比（贤者校服）黑白速写：墨线风格半身像，手指向前" loading="lazy">
-        </a>
-        <div class="meta">
-          <h3>正比（贤者校服）2</h3>
-          <div class="spec"><span>1200 × 1600</span><span>188 KB</span><span>JPG</span></div>
-          <a class="dl" href="images/abyss-ink.jpg" download="阿比斯-正比（贤者校服）2.jpg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
             下载原图
           </a>
