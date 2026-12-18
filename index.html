@@ -7,22 +7,26 @@
 <meta name="description" content="阿比斯 Abyss 角色设定：月猫1、贤者，原图下载。">
 <style>
   :root {
-    --bg: #0e0c0b;
-    --panel: #1a1514;
-    --line: #2f2523;
-    --text: #f2eae6;
-    --muted: #a99992;
-    --red: #c8322a;
-    --red-hi: #e25148;
+    --bg: #f4faf5;
+    --panel: #ffffff;
+    --line: #d6e8da;
+    --line-strong: #b6d5bd;
+    --text: #1e2f24;
+    --muted: #607a69;
+    --green: #3f8c5a;
+    --green-hi: #57a972;
+    --green-deep: #2c6a46;
+    --green-soft: #e8f4eb;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  ::selection { background: rgba(111, 181, 134, .35); }
   body {
     margin: 0;
     min-height: 100vh;
     background:
-      radial-gradient(1200px 560px at 50% -12%, rgba(200, 50, 42, .20), transparent 60%),
-      linear-gradient(180deg, #100d0c 0%, var(--bg) 36%, #0b0a09 100%);
+      radial-gradient(1100px 520px at 50% -10%, rgba(126, 190, 146, .28), transparent 62%),
+      linear-gradient(180deg, #f8fcf9 0%, var(--bg) 40%, #eef7f0 100%);
     color: var(--text);
     font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
     line-height: 1.7;
@@ -39,6 +43,7 @@
     line-height: 1.1;
     letter-spacing: .06em;
     font-size: clamp(40px, 5vw, 92px);
+    color: #1c3226;
   }
   .hero h1 .zh { display: block; }
   .hero h1 .en {
@@ -49,42 +54,44 @@
     font-weight: 400;
     letter-spacing: .55em;
     text-indent: .55em;
-    color: var(--muted);
+    color: #7c9a87;
   }
 
   /* ── 简介 ── */
   .intro { margin-bottom: clamp(16px, 1.4vw, 24px); }
   .box {
-    background: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,0));
+    background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 14px;
     padding: clamp(20px, 1.6vw, 30px) clamp(22px, 1.8vw, 34px);
+    box-shadow: 0 10px 26px -22px rgba(47, 107, 71, .45);
   }
   .box h2 {
     margin: 0 0 clamp(10px, .9vw, 14px);
     font-size: clamp(12px, .85vw, 14px);
     font-weight: 600;
     letter-spacing: .3em;
-    color: var(--red-hi);
+    color: var(--green);
   }
-  .box p { margin: 0; font-size: clamp(15px, 1.05vw, 19px); color: #ddd2cc; }
+  .box p { margin: 0; font-size: clamp(15px, 1.05vw, 19px); color: #3c4f43; }
   .box p + p { margin-top: clamp(8px, .7vw, 13px); }
 
   /* ── 注意事项 ── */
   .warn {
     background:
-      linear-gradient(180deg, rgba(200, 50, 42, .10), rgba(200, 50, 42, .02)),
+      linear-gradient(180deg, rgba(111, 181, 134, .16), rgba(111, 181, 134, .03)),
       var(--panel);
-    border: 1px solid rgba(200, 50, 42, .38);
+    border: 1px solid rgba(63, 140, 90, .35);
     border-radius: 14px;
     padding: clamp(20px, 1.7vw, 32px) clamp(22px, 1.9vw, 36px);
     margin-bottom: clamp(32px, 3.2vw, 56px);
+    box-shadow: 0 12px 30px -24px rgba(47, 107, 71, .5);
   }
   .warn h2 {
     margin: 0 0 clamp(10px, 1vw, 16px);
     font-size: clamp(15px, 1.1vw, 19px);
     font-weight: 700;
-    color: var(--red-hi);
+    color: var(--green-deep);
     letter-spacing: .08em;
   }
   .warn-list {
@@ -98,7 +105,7 @@
     position: relative;
     padding-left: clamp(20px, 1.6vw, 26px);
     font-size: clamp(14.5px, 1vw, 18px);
-    color: #ddd2cc;
+    color: #3c4f43;
   }
   .warn-list li::before {
     content: "";
@@ -108,15 +115,15 @@
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: var(--red-hi);
-    box-shadow: 0 0 0 3px rgba(200, 50, 42, .18);
+    background: var(--green);
+    box-shadow: 0 0 0 3px rgba(63, 140, 90, .16);
   }
   .warn-extra {
     margin: clamp(12px, 1vw, 18px) 0 0;
     padding-top: clamp(12px, 1vw, 18px);
-    border-top: 1px dashed rgba(200, 50, 42, .3);
+    border-top: 1px dashed rgba(63, 140, 90, .3);
     font-size: clamp(14.5px, 1vw, 18px);
-    color: #ddd2cc;
+    color: #3c4f43;
   }
 
   /* ── 图集 ── */
@@ -132,6 +139,7 @@
     font-size: clamp(19px, 1.4vw, 25px);
     font-weight: 600;
     letter-spacing: .1em;
+    color: #1c3226;
   }
   .section-head span {
     font-size: clamp(11px, .8vw, 13px);
@@ -152,12 +160,17 @@
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    transition: transform .18s ease, border-color .18s ease;
+    box-shadow: 0 10px 28px -24px rgba(40, 90, 60, .55);
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
   }
-  .card:hover { transform: translateY(-3px); border-color: rgba(200, 50, 42, .6); }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(63, 140, 90, .55);
+    box-shadow: 0 16px 34px -24px rgba(40, 90, 60, .6);
+  }
   .feature { margin-bottom: clamp(16px, 1.4vw, 24px); }
   .thumb {
-    background: #fff;
+    background: #f2f9f4;
     height: clamp(250px, 22vw, 360px);
     display: flex;
     align-items: center;
@@ -169,9 +182,9 @@
   .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
   .thumb.wide img { width: 100%; height: 100%; object-fit: contain; }
   .meta { padding: clamp(14px, 1.1vw, 20px) clamp(15px, 1.2vw, 22px) clamp(16px, 1.3vw, 22px); display: flex; flex-direction: column; gap: 11px; flex: 1; }
-  .meta h3 { font-size: clamp(16px, 1.1vw, 20px); margin: 0; font-weight: 600; letter-spacing: .04em; }
+  .meta h3 { font-size: clamp(16px, 1.1vw, 20px); margin: 0; font-weight: 600; letter-spacing: .04em; color: #1c3226; }
   .spec { color: var(--muted); font-size: clamp(12px, .85vw, 14.5px); display: flex; gap: 9px; flex-wrap: wrap; }
-  .spec span::before { content: "·"; margin-right: 9px; color: #5a4a44; }
+  .spec span::before { content: "·"; margin-right: 9px; color: #a9c2b0; }
   .spec span:first-child::before { content: none; margin: 0; }
   .dl {
     margin-top: auto;
@@ -182,16 +195,16 @@
     width: 100%;
     padding: clamp(11px, .85vw, 15px) 14px;
     border-radius: 9px;
-    background: linear-gradient(180deg, var(--red-hi), var(--red));
+    background: linear-gradient(180deg, var(--green-hi), var(--green));
     color: #fff;
     font-size: clamp(13.5px, .95vw, 16px);
     font-weight: 600;
     text-decoration: none;
     letter-spacing: .06em;
-    box-shadow: 0 8px 20px -8px rgba(224, 68, 59, .7);
+    box-shadow: 0 10px 22px -10px rgba(63, 140, 90, .65);
     transition: filter .15s ease;
   }
-  .dl:hover { filter: brightness(1.1); }
+  .dl:hover { filter: brightness(1.06); }
   .dl svg { width: clamp(15px, 1vw, 18px); height: clamp(15px, 1vw, 18px); flex: 0 0 auto; }
 
   @media (orientation: landscape) and (max-height: 560px) {
