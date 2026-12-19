@@ -34,6 +34,26 @@
   }
   .wrap { width: 100%; max-width: clamp(1160px, 76vw, 1500px); margin: 0 auto; }
 
+  /* ── 顶部跳转 ── */
+  .top-nav { display: flex; justify-content: flex-end; margin-bottom: clamp(10px, 1.2vw, 18px); }
+  .site-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: clamp(8px, .7vw, 11px) clamp(16px, 1.3vw, 22px);
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--green-deep);
+    font-size: clamp(13px, .95vw, 15px);
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-decoration: none;
+    box-shadow: 0 8px 20px -16px rgba(47, 107, 71, .5);
+    transition: border-color .15s ease, transform .15s ease, background .15s ease;
+  }
+  .site-link:hover { border-color: var(--green); transform: translateY(-1px); background: var(--green-soft); }
+
   /* ── 头部 ── */
   .hero { text-align: left; margin-bottom: clamp(32px, 3.6vw, 56px); }
   .hero h1 {
@@ -245,6 +265,10 @@
 </head>
 <body>
   <div class="wrap">
+    <div class="top-nav">
+      <a class="site-link" href="https://1xyn0412-bot.github.io/rolor-image-download/">罗尔·柯思凡 →</a>
+    </div>
+
     <header class="hero">
       <h1>
         <span class="zh">阿比斯<img class="job-icon" src="images/sage-icon.png" alt="最终幻想14 贤者职业图标" title="贤者 Sage"></span>
